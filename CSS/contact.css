@@ -1,0 +1,131 @@
+﻿/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #6a0dad, #b966e7);
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contact Container */
+.contact-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+    .contact-container h1 {
+        font-size: 2.5rem;
+        color: white;
+        margin-bottom: 10px;
+    }
+
+.intro-text {
+    color: #f1f1f1;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+}
+
+/* Wrapper for form + info */
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* Contact Form */
+.contact-form {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 30px;
+    background: #fff;
+    color: #6a0dad;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+    .btn:hover {
+        background: #ffdeff;
+        color: #4b0082;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        border: none;
+        border-radius: 8px;
+        padding: 12px;
+        font-size: 1rem;
+        background: #f9f9f9;
+    }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: 2px solid #6a0dad;
+        }
+
+    .contact-form button {
+        background: #6a0dad;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        padding: 12px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+
+        .contact-form button:hover {
+            background: #520a9e;
+        }
+
+/* Contact Info */
+.contact-info {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+    .contact-info h2 {
+        color: #6a0dad;
+        margin-bottom: 20px;
+    }
+
+    .contact-info p {
+        margin: 12px 0;
+        font-size: 1rem;
+    }
+
+    .contact-info i {
+        color: #6a0dad;
+        margin-right: 10px;
+    }
+
+    .contact-info a {
+        color: #6a0dad;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
